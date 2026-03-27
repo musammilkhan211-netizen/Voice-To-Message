@@ -1,0 +1,5 @@
+{
+  "name": "VoiceCode Converter",
+  "description": "Convert voice messages into code snippets or encoded formats using Gemini AI.",
+  "requestFramePermissions": ["microphone"]
+}
